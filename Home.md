@@ -22,4 +22,4 @@
 3. Разработка слоя для работы с HSQLDB
 
 **Архитектура приложения**
-![](https://drive.google.com/file/d/0Bwp9UnKsZutOY080LUlsRFBMdGM/view?usp=sharing)
+[![Untitled Diagram.png](https://s2.postimg.org/k917lmfih/Untitled_Diagram.png)](https://postimg.org/image/wnnzly70l/)
